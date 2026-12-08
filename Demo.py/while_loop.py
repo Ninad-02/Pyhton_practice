@@ -83,3 +83,21 @@ print()
 
 
 #.9 count total num of digit in given number using while 
+#11. Add digit in given num  
+
+# num=int(input("enter number: "))
+# sum = 0
+# while num > 0:
+#     digit= num%10
+#     sum=sum+digit
+#     num//=10
+# print("Sum of digits: ",sum)
+
+
+num=int(input("enter number: "))
+product = 1
+while num > 0:
+    digit= num%10
+    product=product*digit
+    num//=10
+print("product of digits: ",product)
