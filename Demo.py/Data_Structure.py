@@ -122,3 +122,76 @@ print(a[0:3])
 #7.last 3 characters using slicing 
 a ="Python"
 print(a[3:])
+
+
+#8. reverse the string using slicing 
+a ="Python"
+print(a[: : -1])
+
+
+#9.Convert string into uppercase
+a ="Python"
+print(a.upper())
+
+
+#10.convert string into lowercase
+a ="Python"
+print(a.lower())
+
+
+#11.convert first character of string to capital 
+a ="Python"
+print(a.title())
+
+
+#12.count how many times a perticular character appears in string 
+a = "python is fun"
+print(a.count('n'))
+
+#13.replace all spaces with underscore in a string 
+a = "python is fun"
+b = a.replace("python","Java")
+print(b)
+
+
+#14.check whether given word is present in string 
+a = "python is fun"
+print("python" in a)
+
+#15.remove leading and trailing spaces in string 
+a = "   python is fun   "
+print(a.strip())
+
+
+#16.check whether the string is palindrome or not 
+
+a = 'radar'
+if a == a[: : -1]:
+    print("It is palindrome")
+else:
+ print("none")
+
+#17 
+
+# a = input("enter word")
+# b= 0
+# if a == ['a','e','i','o','u']:
+#    print
+   
+
+
+# #18. find count of words in string 
+# a = "python is fun"
+# print(len(a))
+
+
+
+square= {x: x*x for x in range(1,11)}
+print(square)
+
+
+even = [x for x in range(1,11) if x%2==0]
+print(even)
+
+odd = [x for x in range(1,11) if x%2!=0]
+print(odd)
