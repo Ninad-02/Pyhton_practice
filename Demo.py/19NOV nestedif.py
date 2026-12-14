@@ -224,42 +224,42 @@
 
 #---------- intermediate Questions -----------------------
 
-# a = 5
-# fact = 1
-# for i in range(1,a+1):
-#     fact = fact *i
-# print(fact)
+a = 5
+fact = 1
+for i in range(1,a+1):
+    fact = fact *i
+print(fact)
 
 #-------------------------------------------------------------------------------------------
 #Nested For Loop 
 
-#1.
+# #1.
 for i in range(1,4):
     for j in range(1,4):
         print("*",end=" ")
     print()
 
 
-#2. 4 x 4 number pttern 
+# #2. 4 x 4 number pttern 
 
-for i in range(1,5):
-    for j in range(1,5):
-        print(j,end=" ")
-    print()    
+# for i in range(1,5):
+#     for j in range(1,5):
+#         print(j,end=" ")
+#     print()    
 
-#3.
-for i in range(1,4):
-    for j in range(1,i+1):
-        print(j,end=" ")
-    print()
+# #3.
+# for i in range(1,4):
+#     for j in range(1,i+1):
+#         print(j,end=" ")
+#     print()
 
-#4.
-abc ="A","B","C"
+# #4.
+# abc ="A","B","C"
 
-for i in(abc):
-    for j in range(1,4):
-        print(i,end=" ")
-    print()    
+# for i in(abc):
+#     for j in range(1,4):
+#         print(i,end=" ")
+#     print()    
 
 
 #5.

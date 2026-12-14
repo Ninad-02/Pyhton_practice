@@ -580,9 +580,13 @@ print(a%b)
 #7.(**)
 print(a**2)
 
-
-
-
+# 8. check whether is greater than b 
+a = 25 
+b = 5 
+if a > b :
+    print(a," a is greater than b")
+else:
+    ("a is not greater than b")
 
 
 
