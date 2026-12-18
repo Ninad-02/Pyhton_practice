@@ -1,21 +1,21 @@
-# #age = int(input("Enter your age: "))
-# #country = input("enter your country name: ")
-# #state = input("enter your state: ")
-# #district = input("enter your district: ")
+age = int(input("Enter your age: "))
+country = input("enter your country name: ")
+state = input("enter your state: ")
+district = input("enter your district: ")
 
-# #if age >= 18:
-#   #  if country == "India":
-#         #if state == "Maharashtra":
-#             ##if district == "Pune": 
-#                 #print("eligible")
-#             #else:
-#                 #print("city is not as per rule")
-#         ##else:
-#             #print("state is not as per rule")
-#     #else:
-#        # print("country is not as per rule")
-# #else:
-#     #print("Age is not as per rule")                           
+if age >= 18:
+   if country == "India":
+        if state == "Maharashtra":
+            if district == "Pune": 
+                print("eligible")
+            else:
+                print("city is not as per rule")
+        else:
+            print("state is not as per rule")
+    else:
+       print("country is not as per rule")
+else:
+    print("Age is not as per rule")                           
 
 
 # #-------------- Nested if Practice Questions -------------------
